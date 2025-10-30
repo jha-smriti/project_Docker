@@ -40,7 +40,7 @@
 ## 🎥 Demo Video
 
 Watch the full walkthrough here:  
-▶️ [Loom Video - NovaJudge Demo](https://www.loom.com/share/41b4872052054b82bc8510589864f3ec?sid=3b3f3181-7ad8-41d6-8dbe-d6cb8cdf0585)
+▶️ [APP-Demo](https://drive.google.com/file/d/1LZ6TREnE4Kq_ncVvHzmOhgPeGwo4cTMx/view?usp=sharing)
 
 ---
 
